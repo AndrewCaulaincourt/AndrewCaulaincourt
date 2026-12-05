@@ -2,10 +2,10 @@
 
 **Full-Cycle Web, 3D WebGL & Cross-Platform Mobile Developer** · Санкт-Петербург / Remote Worldwide
 
-- 🌐 **Сайт и портфолио (RU / EN / DE / ZH):** [andrewromanov.dev](https://andrewromanov.dev) ([Русская версия](https://andrewromanov.dev/ru) · [English](https://andrewromanov.dev/en) · [Deutsch](https://andrewromanov.dev/de) · [中文](https://andrewromanov.dev/zh))
-- 💼 **LinkedIn:** [linkedin.com/in/andrew-romanov-dev](https://www.linkedin.com/in/andrew-romanov-dev/)
-- ✈️ **Telegram:** [@Andrew_Romanov_SPB](https://t.me/Andrew_Romanov_SPB)
-- ✉️ **Email:** [andrewhaskov@gmail.com](mailto:andrewhaskov@gmail.com)
+- **Сайт и портфолио (RU / EN / DE / ZH):** [andrewromanov.dev](https://andrewromanov.dev) ([Русская версия](https://andrewromanov.dev/ru) · [English](https://andrewromanov.dev/en) · [Deutsch](https://andrewromanov.dev/de) · [中文](https://andrewromanov.dev/zh))
+- **LinkedIn:** [linkedin.com/in/andrew-romanov-dev](https://www.linkedin.com/in/andrew-romanov-dev/)
+- **Telegram:** [@Andrew_Romanov_SPB](https://t.me/Andrew_Romanov_SPB)
+- **Email:** [andrewhaskov@gmail.com](mailto:andrewhaskov@gmail.com)
 
 ---
 
